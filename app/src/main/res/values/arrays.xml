@@ -1,0 +1,6 @@
+<resources>
+    <!-- 默认 hook 作用域：改成你要 hook 的目标包名 -->
+    <string-array name="xposed_scope">
+        <item>com.android.systemui</item>
+    </string-array>
+</resources>
